@@ -1,2 +1,4 @@
 *.DS_STORE
 .idea/
+# Trip originals (HEIC/HEVC, ~450 MB). The site uses the web copies in img/travel and vid/.
+img/Korea:China 2026/
