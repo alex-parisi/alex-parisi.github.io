@@ -1,7 +1,7 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
 <head>
-<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects · Alex Parisi</title>
 <meta name="description" content="Side projects by Alex Parisi: JUCE audio plugins, physical drum modelling, a multithreaded audio graph library, and OpenGL/WebGL renderers.">
@@ -10,131 +10,79 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projects · Alex Parisi">
 <meta property="og:description" content="Side projects by Alex Parisi: JUCE audio plugins, physical drum modelling, a multithreaded audio graph library, and OpenGL/WebGL renderers.">
-<meta property="og:url" content="https://atparisi.com/html/projects.html">
 <meta property="og:image" content="https://atparisi.com/img/me.png">
-<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111114" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
-<script src="../js/theme.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/site.css">
-
+<link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="../css/site.css">
 </head>
-<body>
-<a class="visually-hidden" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container">
-    <a class="brand" href="../index.html">
-      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-7 3 14 3-10 2 6 2-3h5"/></svg></span>
-      <span>Alex Parisi <span class="brand-sub">/ software engineer</span></span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="../index.html">Home</a>
-      <a href="../html/projects.html" aria-current="page">Projects</a>
-      <a href="../html/wiki.html">Wiki</a>
-      <button class="theme-toggle" type="button" aria-label="Toggle theme"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
-    </nav>
-  </div>
-</header>
-
-<main id="main">
-
-<div class="container">
-<section class="page-hero">
-  <div>
-    <p class="eyebrow">Side projects</p>
-    <h1>Things I build for fun</h1>
-    <p class="lead">Mostly audio: plugins, physical models, real-time graphs, and the occasional renderer. Everything here is open source.</p>
-    <div class="btn-row">
-      <a class="btn btn-primary" href="https://github.com/alex-parisi"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> All repositories</a>
-    </div>
-  </div>
-  <div class="page-hero-art"><img src="../img/zoot2.jpg" alt="" width="736" height="414"></div>
-</section>
-
-<div class="layout layout-narrow-side">
-  <div class="project-list">
-    
-<article class="card project reveal" id="graphverb">
-  <div class="project-head">
-    <div>
-      <h2>Graphverb</h2>
-      <p class="project-tagline">Spectral-aware reverb processing in C++ with JUCE</p>
-    </div>
-    <a class="btn btn-sm" href="https://github.com/alex-parisi/graphverb"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> View on GitHub</a>
-  </div>
-  <div class="project-body">
-    <div class="project-media"><video src="../vid/graphverb.mp4" poster="../img/graphverb_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Graphverb plugin UI in action"></video></div>
+<body bgcolor="#000000" background="../img/gfx/stars.gif" text="#FFFFFF" link="#00FFFF" vlink="#FF99FF" alink="#FFFF00">
+<a name="top"></a>
+<center>
+<img src="../img/gfx/torch.gif" width="24" height="52" alt="" align="absmiddle" hspace="8"><a href="../index.html"><img class="title" src="../img/gfx/title.gif" width="306" height="61" alt="Alex Parisi" border="0" align="absmiddle"></a><img src="../img/gfx/torch.gif" width="24" height="52" alt="" align="absmiddle" hspace="8"><br>
+<font face="Comic Sans MS, Comic Sans, Arial" size="2" color="#FFFF00"><b>~*~ software engineer ~*~</b></font><br>
+<img src="../img/gfx/globe.gif" width="36" height="36" alt="" align="absmiddle">
+<span class="counter" data-counter data-root="../"></span>
+<img src="../img/gfx/globe.gif" width="36" height="36" alt="" align="absmiddle"><br>
+<img src="../img/gfx/rainbow.gif" width="600" height="8" alt="" style="width:88%"><br>
+<table border="0" cellpadding="2" cellspacing="0"><tr><td align="center">
+<a href="../index.html" onmouseover="document.images['b_home'].src='../img/gfx/btn_home_on.gif'" onmouseout="document.images['b_home'].src='../img/gfx/btn_home.gif'"><img name="b_home" src="../img/gfx/btn_home.gif" width="104" height="26" border="0" alt="Home"></a>
+<img name="b_projects" src="../img/gfx/btn_projects_on.gif" width="104" height="26" border="0" alt="Projects">
+<a href="../html/wiki.html" onmouseover="document.images['b_wiki'].src='../img/gfx/btn_wiki_on.gif'" onmouseout="document.images['b_wiki'].src='../img/gfx/btn_wiki.gif'"><img name="b_wiki" src="../img/gfx/btn_wiki.gif" width="104" height="26" border="0" alt="Wiki"></a>
+</td></tr></table>
+<img src="../img/gfx/rainbow.gif" width="600" height="8" alt="" style="width:88%"><br>
+<img src="../img/gfx/ufo.gif" width="468" height="44" alt=""><br>
+<table width="92%" border="0" cellpadding="0" cellspacing="0"><tr><td>
+<font face="Verdana, Arial" size="1" color="#00FF00"><b>SIDE PROJECTS</b></font><br><h1><img src="../img/gfx/folder.gif" width="16" height="16" alt="" border="0" align="absmiddle" hspace="2"> Things I build for fun <img src="../img/gfx/gear.gif" width="28" height="28" alt="" border="0" align="absmiddle"></h1>
+<p><font size="3">Mostly audio: plugins, physical models, real-time graphs, and the occasional renderer. Everything here is open source.</font></p><p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi"><b> All repositories</b></a></p><p><font size="2"><b>On this page:</b> <a href="#graphverb">Graphverb</a> | <a href="#pdrum">PDrum</a> | <a href="#dibiff">dibiff</a> | <a href="#flap">FLAP</a> | <a href="#opengl-renderer">OpenGL Renderer</a> | <a href="#webgl-renderer">WebGL Renderer</a></font></p>
+<a name="graphverb"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>Graphverb</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Spectral-aware reverb processing in C++ with JUCE</i></p>
+<table align="left" class="projfloat" border="2" bordercolor="#C0C0C0" cellpadding="3" cellspacing="0" width="46%" style="margin:0 12px 6px 0"><tr><td class="projmedia" bgcolor="#000000"><video src="../vid/graphverb.mp4" poster="../img/graphverb_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Graphverb plugin UI in action"></video></td></tr></table>
 <p><code>Graphverb</code> is a JUCE-based audio plugin that performs dynamic, spectral-aware reverb processing using graph analysis and K-Means clustering.</p>
 <p>The process begins with spectral analysis using an STFT, followed by constructing a spectral graph where each bin is a node, and clustering it via a k-means variant. Each cluster is processed through an energy-scaled reverb, and the weighted wet signals are mixed with the dry signal for output.</p>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">C++</span></li><li><span class="chip">JUCE</span></li><li><span class="chip">STFT</span></li><li><span class="chip">k-means</span></li><li><span class="chip">Audio plugin</span></li></ul></div>
-  </div>
-</article>
-<article class="card project reveal" id="pdrum">
-  <div class="project-head">
-    <div>
-      <h2>PDrum</h2>
-      <p class="project-tagline">Physical drum simulation in C++ with JUCE</p>
-    </div>
-    <a class="btn btn-sm" href="https://github.com/alex-parisi/pdrum"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> View on GitHub</a>
-  </div>
-  <div class="project-body">
-    <div class="project-split">
-  <div class="project-media"><video src="../vid/pdrum.mp4" poster="../img/pdrum_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="PDrum plugin UI showing the vibrating membrane"></video></div>
-  <div>
+<br clear="all">
+<p><font color="#00FFFF">[C++]</font> <font color="#00FFFF">[JUCE]</font> <font color="#00FFFF">[STFT]</font> <font color="#00FFFF">[k-means]</font> <font color="#00FFFF">[Audio plugin]</font></p>
+<p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi/graphverb"><b>View on GitHub</b></a></p></td></tr>
+</table><br>
+
+<a name="pdrum"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>PDrum</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Physical drum simulation in C++ with JUCE</i></p>
+<table align="left" class="projfloat" border="2" bordercolor="#C0C0C0" cellpadding="3" cellspacing="0" width="46%" style="margin:0 12px 6px 0"><tr><td class="projmedia" bgcolor="#000000"><video src="../vid/pdrum.mp4" poster="../img/pdrum_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="PDrum plugin UI showing the vibrating membrane"></video></td></tr></table>
     <p><code>PDrum</code> is a physical drum simulation that models the response of a vibrating membrane and a modal resonator to mimic the effects of a drumhead and drum shell.</p>
     <p>The simulation is based on the wave equation and uses a finite difference method to solve it in real time.</p>
     <p>It is designed to be efficient and accurate, allowing for real-time interaction with the drumhead and resonator.</p>
-  </div>
-</div>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">C++</span></li><li><span class="chip">JUCE</span></li><li><span class="chip">Wave equation</span></li><li><span class="chip">Finite differences</span></li><li><span class="chip">Physical modelling</span></li></ul></div>
-  </div>
-</article>
-<article class="card project reveal" id="dibiff">
-  <div class="project-head">
-    <div>
-      <h2>dibiff</h2>
-      <p class="project-tagline">Directed audio graphs in C++</p>
-    </div>
-    <a class="btn btn-sm" href="https://github.com/alex-parisi/dibiff"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> View on GitHub</a>
-  </div>
-  <div class="project-body">
-    <p><code>dibiff</code> is a real-time audio processing library in C++17 that contains a collection of simple and advanced Digital Signal Processing (DSP) elements, which can be processed in a multi-threaded directed graph using modern C++ principles.</p>
+<br clear="all">
+<p><font color="#00FFFF">[C++]</font> <font color="#00FFFF">[JUCE]</font> <font color="#00FFFF">[Wave equation]</font> <font color="#00FFFF">[Finite differences]</font> <font color="#00FFFF">[Physical modelling]</font></p>
+<p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi/pdrum"><b>View on GitHub</b></a></p></td></tr>
+</table><br>
+
+<a name="dibiff"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>dibiff</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Directed audio graphs in C++</i></p>
+<p><code>dibiff</code> is a real-time audio processing library in C++17 that contains a collection of simple and advanced Digital Signal Processing (DSP) elements, which can be processed in a multi-threaded directed graph using modern C++ principles.</p>
 <p>Precision and timing were carefully monitored and managed to ensure low latency and high throughput for easy integration into any environment.</p>
 <p>CMake is used for build configuration, and the Eigen library is used for vector math and Single-Instruction-Multiple-Data (SIMD) operations.</p>
 <p>There is already support for a range of audio-processing blocks, such that simple synthesizers can be constructed and played in real time via a MIDI controller:</p>
-<div class="project-media"><img src="../img/BabysFirstSynth.png" alt="A simple synthesizer built as a dibiff audio graph" loading="lazy" width="1796" height="648"></div>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">C++17</span></li><li><span class="chip">CMake</span></li><li><span class="chip">Eigen</span></li><li><span class="chip">SIMD</span></li><li><span class="chip">MIDI</span></li><li><span class="chip">Multithreading</span></li></ul></div>
-  </div>
-</article>
-<article class="card project reveal" id="flap">
-  <div class="project-head">
-    <div>
-      <h2>FLAP</h2>
-      <p class="project-tagline">Flexible Layout Audio Playground: a GUI for dibiff</p>
-    </div>
-    <a class="btn btn-sm" href="https://github.com/alex-parisi/flap"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> View on GitHub</a>
-  </div>
-  <div class="project-body">
-    <p>Flexible Layout Audio Playground is a GUI companion in C++17 for <code>dibiff</code>, using OpenGL to allow for multiplatform targets, GLFW for window management, CMake for build configuration, and ImGui for GUI bootstrapping.</p>
+<center><table border="2" bordercolor="#C0C0C0" cellpadding="3" cellspacing="0" width="96%"><tr><td class="projmedia" bgcolor="#000000"><img src="../img/BabysFirstSynth.png" alt="A simple synthesizer built as a dibiff audio graph" loading="lazy" width="1796" height="648"></td></tr></table></center>
+<br clear="all">
+<p><font color="#00FFFF">[C++17]</font> <font color="#00FFFF">[CMake]</font> <font color="#00FFFF">[Eigen]</font> <font color="#00FFFF">[SIMD]</font> <font color="#00FFFF">[MIDI]</font> <font color="#00FFFF">[Multithreading]</font></p>
+<p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi/dibiff"><b>View on GitHub</b></a></p></td></tr>
+</table><br>
+
+<a name="flap"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>FLAP</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Flexible Layout Audio Playground: a GUI for dibiff</i></p>
+<p>Flexible Layout Audio Playground is a GUI companion in C++17 for <code>dibiff</code>, using OpenGL to allow for multiplatform targets, GLFW for window management, CMake for build configuration, and ImGui for GUI bootstrapping.</p>
 <p>This tool allows the user to design an audio graph of interconnected audio objects, each operating on a block of sampled audio, in a drag-and-drop environment.</p>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">C++17</span></li><li><span class="chip">OpenGL</span></li><li><span class="chip">GLFW</span></li><li><span class="chip">ImGui</span></li><li><span class="chip">CMake</span></li></ul></div>
-  </div>
-</article>
-<article class="card project reveal" id="opengl-renderer">
-  <div class="project-head">
-    <div>
-      <h2>OpenGL Renderer</h2>
-      <p class="project-tagline">Model renderer using OpenGL and GLFW in C++</p>
-    </div>
-    <a class="btn btn-sm" href="https://github.com/alex-parisi/OpenGL-Renderer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> View on GitHub</a>
-  </div>
-  <div class="project-body">
-    <div class="project-split">
-  <div class="project-media"><video src="../vid/opengl_banner.mp4" poster="../img/opengl_banner_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="OpenGL renderer demo scene"></video></div>
-  <div>
+<br clear="all">
+<p><font color="#00FFFF">[C++17]</font> <font color="#00FFFF">[OpenGL]</font> <font color="#00FFFF">[GLFW]</font> <font color="#00FFFF">[ImGui]</font> <font color="#00FFFF">[CMake]</font></p>
+<p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi/flap"><b>View on GitHub</b></a></p></td></tr>
+</table><br>
+
+<a name="opengl-renderer"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>OpenGL Renderer</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Model renderer using OpenGL and GLFW in C++</i></p>
+<table align="left" class="projfloat" border="2" bordercolor="#C0C0C0" cellpadding="3" cellspacing="0" width="46%" style="margin:0 12px 6px 0"><tr><td class="projmedia" bgcolor="#000000"><video src="../vid/opengl_banner.mp4" poster="../img/opengl_banner_poster.jpg" autoplay loop muted playsinline preload="metadata" aria-label="OpenGL renderer demo scene"></video></td></tr></table>
     <p><strong>Features</strong></p>
     <ul>
       <li>Geometric shape rendering</li>
@@ -147,8 +95,7 @@
       <li>Parallax mapping</li>
       <li>HDR and Bloom</li>
     </ul>
-  </div>
-</div>
+  
 <p>The renderer uses <a href="https://registry.khronos.org/OpenGL/specs/gl/glspec33.core.pdf">OpenGL version 3.3</a>, which is very widely supported. <a href="https://github.com/Dav1dde/glad">GLAD</a> is used to handle the locating of driver-specific functions, enabling interoperability between different systems. <a href="https://www.glfw.org/">GLFW</a> provides easy functionality for creating an OpenGL instance, handling user input, and displaying the buffer to a window.</p>
 <p>The engine handles the inputs from the keyboard and mouse, and therefore also handles the control of the camera. The camera and inputs are passed to the scene, which is rendered every frame. The scene contains a mixture of objects, models, and lights. In addition, there are various shaders attached to the scene that are used for different rendering conditions, like the generation of shadows.</p>
 <p>There are four types of shaders used in the main rendering loop:</p>
@@ -161,52 +108,44 @@
 <p>To generate both directional and point shadows, a shadow map is used: the scene is rendered from the point of view of the light source, and only the depth buffer is kept. This allows each fragment to determine whether or not it is blocked from the light source.</p>
 <p>For directional light sources, an orthographic projection matrix is used to render the depth buffer of a scene. For point sources, a cube map is used instead.</p>
 <p>Model loading is performed with <a href="https://assimp.org/">Assimp</a>, which allows for the importing of models in a multitude of formats.</p>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">C++</span></li><li><span class="chip">OpenGL 3.3</span></li><li><span class="chip">GLAD</span></li><li><span class="chip">GLFW</span></li><li><span class="chip">Assimp</span></li><li><span class="chip">Shadow mapping</span></li></ul></div>
-  </div>
-</article>
-<article class="card project reveal" id="webgl-renderer">
-  <div class="project-head">
-    <div>
-      <h2>WebGL Renderer</h2>
-      <p class="project-tagline">Brownian motion rendered live in your browser</p>
-    </div>
-    
-  </div>
-  <div class="project-body">
-    <div class="project-split">
-  <div class="gl-frame"><canvas id="glcanvas" width="500" height="500" aria-label="Fractal Brownian motion rendered with WebGL"></canvas></div>
-  <div>
+<br clear="all">
+<p><font color="#00FFFF">[C++]</font> <font color="#00FFFF">[OpenGL 3.3]</font> <font color="#00FFFF">[GLAD]</font> <font color="#00FFFF">[GLFW]</font> <font color="#00FFFF">[Assimp]</font> <font color="#00FFFF">[Shadow mapping]</font></p>
+<p><img src="../img/gfx/arrow.gif" width="28" height="14" alt="" border="0" align="absmiddle"> <a href="https://github.com/alex-parisi/OpenGL-Renderer"><b>View on GitHub</b></a></p></td></tr>
+</table><br>
+
+<a name="webgl-renderer"></a><table width="100%" border="1" bordercolor="#00FF00" cellpadding="6" cellspacing="0" bgcolor="#000033">
+<tr><td bgcolor="#000080" align="center"><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"><font face="Comic Sans MS, Comic Sans, Arial" size="4" color="#FFFF00"><b>WebGL Renderer</b></font><img src="../img/gfx/cd.gif" width="36" height="36" alt="" border="0" align="absmiddle" hspace="6"></td></tr>
+<tr><td><p><i>Brownian motion rendered live in your browser</i></p>
+<table align="left" class="projfloat" border="2" bordercolor="#C0C0C0" cellpadding="3" cellspacing="0" width="46%" style="margin:0 12px 6px 0"><tr><td class="projmedia" bgcolor="#000000"><canvas id="glcanvas" width="500" height="500" aria-label="Fractal Brownian motion rendered with WebGL"></canvas></td></tr></table>
     <p>The animation on the left is rendered in-browser directly using WebGL, which can utilize your GPU for better performance.</p>
     <p>Brownian motion is an estimation of the random motion of particles that are suspended in a medium like a liquid or gas.</p>
     <p>The noise map is generated by a fragment shader that generates fractal patterns using a <a href="https://en.wikipedia.org/wiki/Fractional_Brownian_motion">fractal Brownian motion</a> algorithm.</p>
-  </div>
-</div>
-    <div class="project-tags"><ul class="chips"><li><span class="chip">WebGL</span></li><li><span class="chip">GLSL</span></li><li><span class="chip">Fragment shaders</span></li><li><span class="chip">fBm</span></li></ul></div>
-  </div>
-</article>
-  </div>
-  <aside class="sidebar">
-    <div class="card card-pad">
-      <p class="side-title">On this page</p>
-      <ul class="toc" data-spy><li><a href="#graphverb">Graphverb</a></li><li><a href="#pdrum">PDrum</a></li><li><a href="#dibiff">dibiff</a></li><li><a href="#flap">FLAP</a></li><li><a href="#opengl-renderer">OpenGL Renderer</a></li><li><a href="#webgl-renderer">WebGL Renderer</a></li></ul>
-    </div>
-  </aside>
-</div>
-</div>
+<br clear="all">
+<p><font color="#00FFFF">[WebGL]</font> <font color="#00FFFF">[GLSL]</font> <font color="#00FFFF">[Fragment shaders]</font> <font color="#00FFFF">[fBm]</font></p>
+</td></tr>
+</table><br>
 
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p>&copy; <span data-year>2026</span> Alex Parisi &middot; Built by hand, hosted on GitHub Pages.</p>
-    <div class="footer-links">
-      <a href="https://github.com/alex-parisi" rel="me"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg> GitHub</a>
-      <a href="https://www.linkedin.com/in/alextparisi/" rel="me"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9h3v10zM6.5 7.7A1.7 1.7 0 1 1 6.5 4.3a1.7 1.7 0 0 1 0 3.4zM19 19h-3v-4.9c0-1.2 0-2.7-1.6-2.7s-1.9 1.3-1.9 2.6V19h-3V9h2.9v1.4h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.6V19z"/></svg> LinkedIn</a>
-      <a href="mailto:alex@atparisi.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Email</a>
-    </div>
-  </div>
-</footer>
-<script src="../js/site.js"></script>
-<script src="../js/brownian_motion.js"></script>
+</td></tr></table>
+<img src="../img/gfx/lightning.gif" width="468" height="18" alt=""><br>
+<img src="../img/gfx/flames.gif" width="468" height="36" alt="" style="width:88%"><br><br>
+<img src="../img/gfx/dancer.gif" width="42" height="45" alt="" align="absmiddle" hspace="10">
+<a href="mailto:alex@atparisi.com"><img src="../img/gfx/mailbox.gif" width="48" height="42" alt="Email" border="0" align="absmiddle"></a>
+<img src="../img/gfx/at.gif" width="40" height="40" alt="" align="absmiddle" hspace="10">
+<img src="../img/gfx/cd.gif" width="36" height="36" alt="" align="absmiddle" hspace="10">
+<img src="../img/gfx/dancer.gif" width="42" height="45" alt="" align="absmiddle" hspace="10"><br><br>
+<img src="../img/gfx/netscape.gif" width="88" height="31" alt="">
+<img src="../img/gfx/ie5.gif" width="88" height="31" alt="">
+<img src="../img/gfx/800x600.gif" width="88" height="31" alt="">
+<img src="../img/gfx/html4.gif" width="88" height="31" alt="">
+<img src="../img/gfx/anybrowser.gif" width="88" height="31" alt="">
+<a href="https://github.com/alex-parisi/alex-parisi.github.io"><img src="../img/gfx/github.gif" width="88" height="31" alt="" border="0"></a>
+<br><br>
+<font face="Comic Sans MS, Comic Sans, Arial" size="2">&copy; <span data-year>2026</span> Alex Parisi &middot; Built by hand, hosted on GitHub Pages.<br>
+<a href="https://github.com/alex-parisi">GitHub</a> | <a href="https://www.linkedin.com/in/alextparisi/">LinkedIn</a> | <a href="mailto:alex@atparisi.com">Email</a></font>
+<br><br>
+</center>
+<script type="text/javascript" src="../js/site.js"></script>
+<script type="text/javascript" src="../js/trail.js"></script>
+<script type="text/javascript" src="../js/brownian_motion.js"></script>
 </body>
 </html>

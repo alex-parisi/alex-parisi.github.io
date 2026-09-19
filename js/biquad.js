@@ -1,9 +1,9 @@
 /* Filter lab: interactive Bode plots for second-order (biquad) filters.
    Coefficient formulae follow the Audio EQ Cookbook (R. Bristow-Johnson).
 
-   Usage: <div class="lab card" data-filter="lowpass" data-controls="fc,q[,gain][,skirt]">
+   Usage: <div class="lab" data-filter="lowpass" data-controls="fc,q[,gain][,skirt]">
    The script builds the controls, computes the response and draws magnitude
-   and phase on two canvases. Redraws on resize and on theme change. */
+   and phase on two canvases. Redraws on resize. */
 (function () {
   var FS = 48000;
   var F_MIN = 20, F_MAX = 20000, N = 400;
@@ -226,7 +226,6 @@
 
     [inFc, inQ, inGain, inSkirt].forEach(function (el) { if (el) el.addEventListener('input', render); });
     window.addEventListener('resize', render);
-    window.addEventListener('themechange', render);
     // Fonts may load after first paint; redraw once they are ready.
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
     render();
